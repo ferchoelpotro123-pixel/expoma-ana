@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriBOT - Chat Completo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Background Blobs -->
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="gem-icon">🥗</span>
+                <span class="logo-text">NutriBOT</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#features">Características</a>
+                <a href="index.html#about">Acerca de</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Full Screen Chat Section -->
+    <section class="full-screen-chat-section">
+        <div class="large-chat-container">
+            <div class="chatbot-header large-header">
+                <div class="header-content">
+                    <span class="header-icon">🥗</span>
+                    <span>NutriBOT Assistant</span>
+                </div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span> En línea
+                </div>
+            </div>
+
+            <div id="chatbot-messages" class="chatbot-messages large-messages">
+                <div class="message bot-message">
+                    <div class="message-content">¡Hola! Soy tu asistente NutriBOT. Estoy listo para ayudarte a
+                        planificar tus comidas o responder tus dudas. ¿Por dónde empezamos? 🥑</div>
+                </div>
+            </div>
+
+            <div class="chatbot-input-container large-input">
+                <input type="text" id="chatbot-input" placeholder="Escribe tu consulta sobre nutrición aquí..."
+                    autocomplete="off" />
+                <button id="send-btn" class="send-btn" title="Enviar mensaje">
+                    <span>Enviar</span>
+                    <span class="send-icon">➤</span>
+                </button>
+            </div>
+
+            <div class="chatbot-footer">
+                <small>Powered by Google Gemini</small>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

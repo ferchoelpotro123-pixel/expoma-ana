@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriBOT - Asistente de Nutrición IA</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Background Blobs -->
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Landing Page -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="gem-icon">🥗</span>
+                <span class="logo-text">NutriBOT</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#features">Características</a>
+                <a href="#about">Acerca de</a>
+                <button class="btn-primary" onclick="window.location.href='pagetwo.html'">Consultar IA</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Bienvenido a <span class="gradient-text">NutriBOT</span></h1>
+                <p>Tu asistente de nutrición potenciado por Google Gemini</p>
+                <p class="subtitle">Planes de alimentación, análisis de recetas y consejos saludables con IA</p>
+                <button class="btn-cta" onclick="window.location.href='pagetwo.html'">Empieza tu Cambio 🍏</button>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-gem gem-1">🥑</div>
+                <div class="floating-gem gem-2">🥕</div>
+                <div class="floating-gem gem-3">🍎</div>
+                <div class="chat-bubble">¿Qué comemos hoy?</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Características Principales</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Análisis Calórico</h3>
+                <p>Calcula calorías y macronutrientes de tus comidas al instante</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🥗</div>
+                <h3>Recetas Saludables</h3>
+                <p>Descubre recetas deliciosas adaptadas a tus objetivos</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privado</h3>
+                <p>Tus datos de salud están protegidos y seguros</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>Consejos 24/7</h3>
+                <p>Resuelve tus dudas sobre nutrición en cualquier momento</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Interfaz Fresca</h3>
+                <p>Diseño intuitivo que te motiva a seguir cuidándote</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Siempre Contigo</h3>
+                <p>Lleva tu nutricionista de bolsillo a donde vayas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>Acerca de NutriBOT</h2>
+        <p>
+            NutriBOT es tu compañero ideal para un estilo de vida saludable. Utilizando la avanzada IA de Google
+            Gemini,
+            te ayudamos a tomar mejores decisiones alimenticias, planificar tus comidas y entender mejor lo que comes.
+            Sin dietas restrictivas, solo inteligencia aplicada a tu bienestar.
+        </p>
+    </section>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-icon" class="chatbot-toggle">
+        <span class="gem-indicator">🥗</span>
+        <span class="bubble-text">NutriChat</span>
+    </div>
+
+    <div id="chatbot-container" class="hidden chatbot-widget">
+        <div id="chatbot-header" class="chatbot-header">
+            <div class="header-content">
+                <span class="header-icon">🥗</span>
+                <span>NutriBOT Bot</span>
+            </div>
+            <button id="close-btn" class="close-btn">&times;</button>
+        </div>
+
+        <div id="chatbot-body" class="chatbot-body">
+            <div id="chatbot-messages" class="chatbot-messages">
+                <div class="message bot-message">
+                    <div class="message-content">¡Hola! Soy tu asistente NutriBOT. ¿Buscas una receta o consejos de
+                        dieta hoy? 🍏</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="chatbot-input-container" class="chatbot-input-container">
+            <input type="text" id="chatbot-input" placeholder="Pregunta sobre alimentos..." autocomplete="off" />
+            <button id="send-btn" class="send-btn" title="Enviar mensaje">
+                <span>Enviar</span>
+                <span class="send-icon">➤</span>
+            </button>
+        </div>
+
+        <div class="chatbot-footer">
+            <small>Powered by Google Gemini</small>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 NutriBOT. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

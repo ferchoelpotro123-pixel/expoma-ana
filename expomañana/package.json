@@ -1,0 +1,8 @@
+{
+    "name": "nutribot",
+    "version": "1.0.0",
+    "description": "NutriBOT Chatbot",
+    "dependencies": {
+        "node-fetch": "^2.6.1"
+    }
+}
